@@ -1,0 +1,11 @@
+timestamp,level,message
+1045,ERROR,Database connection failed
+1020,INFO,Server started
+1080,WARNING,High memory usage
+1010,ERROR,Login failed
+1030,INFO,User logged in
+1030,DEBUG,Parsing request headers
+1005,INFO,Health check passed
+1060,ERROR,HTTP 504 gateway timeout
+1020,WARNING,Cache eviction rate rising
+1050,INFO,Session token issued

@@ -1,0 +1,37 @@
+[
+  {
+    "directory": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP",
+    "command": "clang++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/include -c src/main.cpp",
+    "file": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/src/main.cpp"
+  },
+  {
+    "directory": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP",
+    "command": "clang++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/include -c src/generate_logs.cpp",
+    "file": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/src/generate_logs.cpp"
+  },
+  {
+    "directory": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP",
+    "command": "clang++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/include -c src/in_memory_sort.cpp",
+    "file": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/src/in_memory_sort.cpp"
+  },
+  {
+    "directory": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP",
+    "command": "clang++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/include -c src/external_sort.cpp",
+    "file": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/src/external_sort.cpp"
+  },
+  {
+    "directory": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP",
+    "command": "clang++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/include -c src/k_way_merge.cpp",
+    "file": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/src/k_way_merge.cpp"
+  },
+  {
+    "directory": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP",
+    "command": "clang++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/include -c src/benchmark.cpp",
+    "file": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/src/benchmark.cpp"
+  },
+  {
+    "directory": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP",
+    "command": "clang++ -std=c++17 -O2 -Wall -Wextra -Wpedantic -I/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/include -c src/validation.cpp",
+    "file": "/Users/apple/Desktop/DSAMAJOR/External_Sorting_CPP/src/validation.cpp"
+  }
+]
